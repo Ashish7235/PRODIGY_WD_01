@@ -1,0 +1,50 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+/* Navigation bar */
+#navbar {
+    position: fixed;
+    top: 0;
+    width: 100%;
+    background: transparent;
+    padding: 15px 0;
+    transition: background-color 0.3s ease;
+}
+
+/* Menu items */
+#navbar ul {
+    display: flex;
+    justify-content: center;
+    list-style: none;
+}
+
+#navbar ul li {
+    margin: 0 20px;
+}
+
+#navbar ul li a {
+    text-decoration: none;
+    color: black;
+    font-size: 18px;
+    transition: color 0.3s ease;
+}
+
+/* Hover effect */
+#navbar ul li a:hover {
+    color: red;
+}
+
+/* Navbar style on scroll */
+.scrolled {
+    background-color: #333;
+}
+
+/* Page content */
+.content {
+    padding-top: 100px;
+    text-align: center;
+}
